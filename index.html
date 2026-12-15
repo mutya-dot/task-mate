@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskMate | Student Task Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h2 class="logo">TaskMate.</h2>
+            <span class="student-label">Student Dashboard</span>
+        </header>
+
+        <main>
+            <section class="welcome">
+                <p class="subtitle">STUDENT TASK PLANNER</p>
+                <h1>Good day! 👋</h1>
+                <p>Let's organize your school tasks and stay productive.</p>
+            </section>
+
+            
+<section class="stats">
+    <div class="stat-card total">
+        <span>Total Tasks</span>
+        <h2 id="totalTasks">0</h2>
+    </div>
+
+    <div class="stat-card pending">
+        <span>Pending</span>
+        <h2 id="pendingTasks">0</h2>
+    </div>
+
+    <div class="stat-card completed">
+        <span>Completed</span>
+        <h2 id="completedTasks">0</h2>
+    </div>
+</section>
+
+            <section class="task-section">
+                <div class="section-heading">
+                    <div>
+                        <h2>Today's Tasks</h2>
+                        <p>Manage your school activities.</p>
+                    </div>
+                </div>
+
+                <form id="taskForm">
+                    <input
+                        type="text"
+                        id="taskInput"
+                        placeholder="Enter a new task..."
+                        required
+                    >
+
+                    <input
+                        type="date"
+                        id="dueDate"
+                        required
+                    >
+
+                    <button type="submit">+ Add Task</button>
+                </form>
+
+                <div id="taskList" class="task-list"></div>
+            </section>
+        </main>
+
+        <footer>
+            <p>© 2026 TaskMate. Stay organized, stay productive.</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
