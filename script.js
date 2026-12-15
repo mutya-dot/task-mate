@@ -2,6 +2,7 @@ const taskForm = document.getElementById("taskForm");
 const taskInput = document.getElementById("taskInput");
 const dueDate = document.getElementById("dueDate");
 const taskList = document.getElementById("taskList");
+dueDate.min = new Date().toLocaleDateString("en-CA");
 
 const sampleTasks = [
     {
